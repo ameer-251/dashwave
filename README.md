@@ -13,7 +13,7 @@
 
 ### ماذا يقدّم لك؟
 
-- **Android Auto:** الخرائط والموسيقى والمكالمات على شاشة السيارة.
+- **نظام Android Auto:** الخرائط والموسيقى والمكالمات على شاشة السيارة.
 - **يوتيوب:** وحده على الشاشة كاملة، أو بجانب الخريطة.
 - **تطبيقات هاتفك:** تفتح كثيراً من تطبيقات الهاتف على شاشة السيارة، ومنها Waze وGoogle Maps، مع لوحة مفاتيح بالعربية والإنجليزية.
 - **الأوامر الصوتية:** قل «خذني إلى البيت» أو «شغّل فيروز»، بالعربية أو الإنجليزية.
@@ -91,19 +91,19 @@
 
 ### أسئلة شائعة
 
-**هل يعمل مع سيارتي؟**
+**هل يعمل مع سيارتي؟**<br>
 يحتاج التطبيق إلى شاشة تدعم CarLife. لا توجد قائمة بسيارات مؤكدة، ومدة التجربة المجانية تكفي لتتأكد بنفسك.
 
-**لا يظهر شيء على شاشة السيارة، ماذا أفعل؟**
+**لا يظهر شيء على شاشة السيارة، ماذا أفعل؟**<br>
 تأكد أن الكابل ينقل البيانات وأنه في منفذ CarLife، ثم افتح CarLife على شاشة السيارة واضغط «تشغيل على شاشة السيارة».
 
-**القائمة تعمل لكن Android Auto لا يظهر؟**
+**القائمة تعمل لكن Android Auto لا يظهر؟**<br>
 قد يحتاج تطبيق Google إلى خطوات قصيرة بعد كل إعادة تشغيل للهاتف. تجدها في صفحة «استعمال Android Auto» في الدليل.
 
-**لماذا يظهر تطبيق بشاشة سوداء؟**
+**لماذا يظهر تطبيق بشاشة سوداء؟**<br>
 تمنع تطبيقات مثل Netflix وشاهد والبنوك عرضها على شاشة أخرى. المنع من أصحابها، ولا يمكننا تغييره.
 
-**هل يعمل دون إنترنت؟**
+**هل يعمل دون إنترنت؟**<br>
 يحتاج يوتيوب والمواقع والأوامر الصوتية إلى إنترنت، وكذلك أي تطبيق آخر يعتمد عليه.
 
 ### التواصل والمساعدة
@@ -112,7 +112,7 @@
 
 ---
 
-DashWave تطبيق مستقل متوافق مع Android Auto. ليس من Google ولا Baidu ولا شركة سيارتك، ولا تابعاً لها. Android Auto علامة تجارية لشركة Google LLC.
+تطبيق DashWave مستقل ومتوافق مع Android Auto. ليس من Google ولا Baidu ولا شركة سيارتك، ولا تابعاً لها. Android Auto علامة تجارية لشركة Google LLC.
 
 </div>
 
@@ -206,19 +206,19 @@ English, Arabic, Turkish, Persian, Kurdish (Sorani), French, Spanish, German, Ru
 
 ### Common questions
 
-**Will it work with my car?**
+**Will it work with my car?**<br>
 The app needs a screen that supports CarLife. There is no list of confirmed cars, and the free trial gives you time to check for yourself.
 
-**Nothing appears on the car screen. What should I do?**
+**Nothing appears on the car screen. What should I do?**<br>
 Check that the cable carries data and is in the CarLife port, then open CarLife on the car screen and tap **Start on the car screen**.
 
-**The menu works, but Android Auto does not appear?**
+**The menu works, but Android Auto does not appear?**<br>
 Google's app may need a few short steps after each phone restart. They are on the "Using Android Auto" page of the guide.
 
-**Why does an app show a black screen?**
+**Why does an app show a black screen?**<br>
 Apps such as Netflix, Shahid and banking apps forbid being shown on another screen. The block comes from those apps and we cannot change it.
 
-**Does it work without internet?**
+**Does it work without internet?**<br>
 YouTube, web sites and voice commands need internet, and so does any other app that depends on it.
 
 ### Contact and help
