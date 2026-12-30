@@ -15,24 +15,24 @@
 
 التُقطت هذه الصور من شاشة سيارة تجريبية على هاتف افتراضي، لا من سيارة حقيقية.
 
-<img src="screenshots/ar_car_menu.png" alt="قائمة السيارة: أيقونات كبيرة تلمسها على شاشة السيارة" width="100%">
+<img src="screenshots/en_car_menu.png" alt="قائمة السيارة: أيقونات كبيرة تلمسها على شاشة السيارة" width="100%">
 
 قائمة السيارة: أيقونات كبيرة تلمسها على شاشة السيارة
 
-<img src="screenshots/ar_car_youtube_map.png" alt="يوتيوب بجانب الخريطة" width="100%">
+<img src="screenshots/en_car_youtube_map.png" alt="يوتيوب بجانب الخريطة" width="100%">
 
 يوتيوب بجانب الخريطة
 
-<img src="screenshots/ar_car_apps.png" alt="تطبيقات هاتفك على شاشة السيارة" width="100%">
+<img src="screenshots/en_car_apps.png" alt="تطبيقات هاتفك على شاشة السيارة" width="100%">
 
 تطبيقات هاتفك على شاشة السيارة
 
 ### صور التطبيق على الهاتف
 
 <p align="center">
-<img src="screenshots/ar_phone_home.png" alt="الشاشة الرئيسية" height="460">
-<img src="screenshots/ar_phone_settings.png" alt="إعدادات الاتصال بالسيارة" height="460">
-<img src="screenshots/ar_phone_dimming.png" alt="تعتيم الشاشة" height="460">
+<img src="screenshots/en_phone_home.png" alt="الشاشة الرئيسية" height="460">
+<img src="screenshots/en_phone_settings.png" alt="إعدادات الاتصال بالسيارة" height="460">
+<img src="screenshots/en_phone_dimming.png" alt="تعتيم الشاشة" height="460">
 </p>
 
 الشاشة الرئيسية، وإعدادات الاتصال بالسيارة، وتعتيم الشاشة. الصور من هاتف افتراضي.
